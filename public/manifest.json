@@ -1,0 +1,39 @@
+{
+  "name": "ThoughtOS — Voice Brain & Action OS",
+  "short_name": "ThoughtOS",
+  "description": "Say 'Suno', 'Hey Suno', or 'Arey Suno' to summon the Dynamic Island listener. Speak in any language — keeps original audio, translates to English, and structures ideas & to-dos locally.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0A0E14",
+  "theme_color": "#0A0E14",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Summon ThoughtOS",
+      "short_name": "Suno",
+      "description": "Open Dynamic Island voice listener immediately",
+      "url": "./?capture=1",
+      "icons": [
+        {
+          "src": "./icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}

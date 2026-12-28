@@ -1,0 +1,130 @@
+/* ThoughtOS Design Tokens — Obsidian Titanium Jarvis HUD & Daylight Glass */
+
+:root,
+[data-theme='dark'] {
+  --bg-canvas: #080B10;
+  --bg-surface: #0F141D;
+  --bg-surface-warm: #141B26;
+  --bg-surface-hover: #1A2331;
+  --bg-surface-elevated: rgba(15, 20, 29, 0.94);
+  --bg-glass: rgba(12, 17, 25, 0.8);
+  --bg-island: #05070A;
+  --bg-backdrop: rgba(3, 5, 9, 0.68);
+
+  --ink-primary: #F1F5F9;
+  --ink-secondary: #A9B6C8;
+  --ink-muted: #708096;
+  --ink-inverse: #080B10;
+
+  --border-subtle: rgba(148, 179, 214, 0.14);
+  --border-strong: rgba(148, 179, 214, 0.26);
+
+  /* Titanium Arc Cyan + Reactor Amber Gold (no purple-on-dark!) */
+  --accent-primary: #38BDF8;
+  --accent-primary-hover: #5CCBFF;
+  --accent-primary-soft: rgba(56, 189, 248, 0.14);
+  --accent-primary-soft-ink: #7DD3FC;
+
+  --accent-sun: #F59E0B;
+  --accent-amber: #F59E0B;
+  --accent-amber-soft: rgba(245, 158, 11, 0.15);
+  --accent-amber-ink: #FCD34D;
+
+  --accent-teal: #10B981;
+  --accent-teal-soft: rgba(16, 185, 129, 0.14);
+  --accent-teal-ink: #6EE7B7;
+
+  --accent-cobalt: #60A5FA;
+  --accent-cobalt-soft: rgba(96, 165, 250, 0.15);
+  --accent-cobalt-ink: #BFDBFE;
+
+  --danger: #F87171;
+  --danger-soft: rgba(248, 113, 113, 0.15);
+
+  /* Category Palette */
+  --cat-product: #38BDF8;
+  --cat-personal: #10B981;
+  --cat-errands: #F59E0B;
+  --cat-creative: #FB7185;
+  --cat-learning: #60A5FA;
+  --cat-health: #34D399;
+  --cat-finance: #94A3B8;
+
+  /* Typography */
+  --font-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --font-sans: 'Inter', 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Radii */
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-pill: 9999px;
+
+  /* Depth & Specular Shadows */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-sm: 0 6px 18px rgba(0, 0, 0, 0.36);
+  --shadow-md: 0 16px 40px rgba(0, 0, 0, 0.48);
+  --shadow-lg: 0 30px 80px rgba(0, 0, 0, 0.65);
+  --shadow-island: 0 22px 60px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(148, 179, 214, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  --shadow-orb: 0 0 30px rgba(56, 189, 248, 0.32), 0 12px 32px rgba(0, 0, 0, 0.52);
+
+  /* Motion */
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-island: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-fast: 160ms;
+  --duration-med: 300ms;
+
+  --max-width: 1160px;
+  --header-height: 76px;
+}
+
+[data-theme='light'] {
+  --bg-canvas: #F3F6FA;
+  --bg-surface: #FFFFFF;
+  --bg-surface-warm: #ECF1F7;
+  --bg-surface-hover: #E3EAF3;
+  --bg-surface-elevated: rgba(255, 255, 255, 0.94);
+  --bg-glass: rgba(255, 255, 255, 0.84);
+  --bg-island: #0A0E14; /* Dynamic Island stays signature obsidian like hardware! */
+  --bg-backdrop: rgba(10, 15, 24, 0.36);
+
+  --ink-primary: #0D141F;
+  --ink-secondary: #46556B;
+  --ink-muted: #6C7D93;
+  --ink-inverse: #FFFFFF;
+
+  --border-subtle: rgba(15, 23, 42, 0.09);
+  --border-strong: rgba(15, 23, 42, 0.18);
+
+  --accent-primary: #0284C7;
+  --accent-primary-hover: #0369A1;
+  --accent-primary-soft: rgba(2, 132, 199, 0.11);
+  --accent-primary-soft-ink: #0369A1;
+
+  --accent-sun: #D97706;
+  --accent-amber: #D97706;
+  --accent-amber-soft: rgba(217, 119, 6, 0.12);
+  --accent-amber-ink: #92400E;
+
+  --accent-teal: #059669;
+  --accent-teal-soft: rgba(5, 150, 105, 0.11);
+  --accent-teal-ink: #047857;
+
+  --accent-cobalt: #2563EB;
+  --accent-cobalt-soft: rgba(37, 99, 235, 0.11);
+  --accent-cobalt-ink: #1D4ED8;
+
+  --danger: #DC2626;
+  --danger-soft: rgba(220, 38, 38, 0.1);
+
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-sm: 0 4px 16px rgba(15, 23, 42, 0.07);
+  --shadow-md: 0 14px 36px rgba(15, 23, 42, 0.1);
+  --shadow-lg: 0 26px 64px rgba(15, 23, 42, 0.16);
+  --shadow-island: 0 20px 52px rgba(10, 14, 20, 0.34), 0 0 0 1px rgba(255, 255, 255, 0.14);
+  --shadow-orb: 0 12px 28px rgba(2, 132, 199, 0.28), 0 4px 12px rgba(10, 14, 20, 0.16);
+}
